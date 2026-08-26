@@ -1,0 +1,212 @@
+/* Start General Styles */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  /* height: 5000px; */
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style-type: none;
+}
+.container {
+  width: 85%;
+  margin: 0 auto;
+}
+.clear {
+  clear: both;
+}
+.sub-title {
+  font-size: 14px;
+  color: #fbb244;
+  background-color: rgba(251, 178, 68, 0.2);
+  display: inline-block;
+  padding: 10px;
+  margin-bottom: 5px;
+}
+.desc {
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+/* End General Styles */
+
+/* Start Styles of Header */
+header {
+  /* background-color: aqua; */
+  padding: 7px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+}
+header .logo {
+  float: left;
+  width: 15%;
+  padding-top: 8px;
+}
+header nav {
+  float: left;
+  width: 65%;
+}
+header button {
+  float: left;
+  width: 15%;
+}
+header nav > ul {
+  text-align: right;
+  margin-right: 15px;
+}
+header nav > ul > li {
+  display: inline-block;
+}
+header nav > ul > li > a {
+  display: block;
+  padding: 10px;
+  text-transform: capitalize;
+  color: rgba(0, 0, 0, 0.7);
+}
+header nav > ul > li > a:hover,
+header nav ul li a:hover .dropdown-icon {
+  color: #081158;
+}
+header nav ul li .dropdown-icon {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.7);
+}
+/* header nav ul li a:hover .dropdown-icon {
+  color: #081158;
+} */
+
+header nav ul .dropdown {
+  position: relative;
+}
+header .dropdown:hover .dropdown-item {
+  display: block;
+}
+header nav ul .dropdown .dropdown-item {
+  position: absolute;
+  top: 46px;
+  left: -27px;
+  background-color: #fff;
+  min-width: 180px;
+  border: 1px solid #081158;
+  border-radius: 10px;
+  display: none;
+}
+header nav ul .dropdown .dropdown-item li a {
+  text-transform: capitalize;
+  display: block;
+  padding: 7px 10px;
+  text-align: left;
+  color: #081158;
+  border-radius: 10px;
+  font-size: 14px;
+}
+header nav ul .dropdown .dropdown-item li a:hover {
+  background-color: #081158;
+  color: #fff;
+}
+header nav ul .dropdown-item .arrow {
+  font-size: 10px;
+  margin-left: 65px;
+}
+
+/* Start Styles of Sub Dropdown */
+header nav ul .sub-dropdown {
+  position: relative;
+}
+header .sub-dropdown:hover .sub-dropdown-item {
+  display: block;
+}
+header nav ul .sub-dropdown .sub-dropdown-item {
+  position: absolute;
+  top: -1px;
+  left: 100%;
+  background-color: #fff;
+  min-width: 180px;
+  border: 1px solid #081158;
+  border-radius: 10px;
+  display: none;
+}
+header nav ul .sub-dropdown .sub-dropdown-item li a {
+  text-transform: capitalize;
+  display: block;
+  padding: 7px 10px;
+  text-align: left;
+  color: #081158;
+  border-radius: 10px;
+  font-size: 14px;
+}
+header nav ul .sub-dropdown .sub-dropdown-item li a:hover {
+  background-color: #081158;
+  color: #fff;
+}
+/* End Styles of Sub Dropdown */
+header .download-btn {
+  width: 150px;
+  background-color: #081158;
+  color: #fbb244;
+  padding: 10px;
+  border: 1px solid #081158;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+/* End Styles of Header */
+
+/* Start Styles of About Section */
+.about {
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+.about-item-left,
+.about-item-right {
+  float: left;
+  width: 48%;
+}
+.about-item-left {
+  margin-right: 15px;
+}
+.about-item-left img {
+  width: 100%;
+}
+.about-title {
+  color: #081158;
+  font-size: 40px;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+}
+.about-list li {
+  margin-bottom: 10px;
+  color: rgba(0, 0, 0, 0.7);
+}
+.about-list li i {
+  color: #081158;
+  margin-right: 10px;
+}
+.about-btn {
+  width: 150px;
+  padding: 15px;
+  margin-top: 15px;
+  text-transform: capitalize;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #081158;
+  color: #fff;
+  border: 1px solid #081158;
+}
+.about-btn:hover {
+  color: #081158;
+  background-color: #fff;
+}
+/* End Styles of About Section */
